@@ -23,6 +23,7 @@ I'm a QA Engineer specializing in test automation, performance testing and data 
 | **Cash-habibi** | Self-hosted, multi-currency personal finance tracker. Accounts, budgets, reports, investments, bank import, English and Arabic. | [Repo](https://github.com/ahmad-thabet/cash-habibi) |
 | **Dakhli (دخلي)** | Take-home pay calculator under Palestinian law. Arabic first, English switch, nothing stored. | [Repo](https://github.com/ahmad-thabet/Dakhli-PS) · [Live](https://dakhli-ps.vercel.app) |
 | **Laylat Mafia** | Mobile-friendly companion for running the Mafia party game, in English and Arabic. | [Repo](https://github.com/ahmad-thabet/laylat-mafia) · [Live](https://laylat-mafia.vercel.app) |
+| **Bawwab (بوّاب)** | Digital invitations made simple. Build an invitation from a template, share personal guest links, collect RSVPs, English and Arabic. | [Repo](https://github.com/ahmad-thabet/bawwab) · [Live](https://bawwab-alpha.vercel.app) |
 
 ---
 
